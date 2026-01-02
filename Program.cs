@@ -11,7 +11,7 @@ namespace WelcomeMsg
         static void Main(string[] args)
         {
             Console.WriteLine("Hello Good Morning");
-            Console.WriteLine("Good Evening");
+            Console.WriteLine("Good Night");
             Console.ReadLine();
         }
     }
